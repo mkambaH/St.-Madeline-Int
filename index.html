@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>St. Madeleine International · School Management System</title>
+    <meta
+      name="description"
+      content="Single-school management system for student attendance, developmental assessments, homework, monthly reports, fees, parent SMS outbox, staff assignments, and transport."
+    />
+    <meta property="og:title" content="St. Madeleine International · School Management System" />
+    <meta
+      property="og:description"
+      content="Single-school management system for student attendance, developmental assessments, homework, monthly reports, fees, parent SMS outbox, staff assignments, and transport."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="icon"
+      type="image/jpeg"
+      href="/assets/aistudio/829003702_18178289719427729_4785137553781067230_n_ca24ebe1.jpg"
+    />
+    <script>
+      window.addEventListener(
+        'error',
+        function (e) {
+          var src = e.filename || '';
+          var stack = (e.error && e.error.stack) || '';
+          if (
+            src.indexOf('chrome-extension://') === 0 ||
+            (stack.indexOf('chrome-extension://') !== -1 && stack.indexOf('/src/') === -1)
+          ) {
+            e.preventDefault();
+            e.stopImmediatePropagation();
+          }
+        },
+        true
+      );
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500&family=Playfair:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600&family=Spline+Sans+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#FAF8F6] text-[#1F1819] antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

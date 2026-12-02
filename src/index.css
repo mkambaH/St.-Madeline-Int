@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-display: "Playfair", Georgia, serif;
+  --font-poppins: "Poppins", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-spline: "Spline Sans Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #faf8f6;
+    color: #1f1819;
+  }
+
+  h1, h2, .font-heading {
+    font-family: var(--font-serif);
+  }
+}
+
+.site-shell {
+  font-family: var(--font-poppins);
+  background-color: #fff8f7;
+  color: #261817;
+}
+
+.site-shell h1,
+.site-shell h2,
+.site-shell .font-display {
+  font-family: var(--font-display);
+}
+
+.site-shell .font-spline {
+  font-family: var(--font-spline);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  body {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-page {
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "St. Madeleine International Final",
+  "description": "Single-school management system for student attendance, developmental assessments, homework, monthly reports, fees, parent SMS outbox, staff assignments, and transport.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
